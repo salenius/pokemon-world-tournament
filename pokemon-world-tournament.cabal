@@ -75,6 +75,7 @@ executable pokemon-world-tournament
                       Champions.Item
                       Damage.Core
                       Battle.Core
+                      Battle.Sorting
 
     -- LANGUAGE extensions used by modules in this package.
     -- other-extensions:
