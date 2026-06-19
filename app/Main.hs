@@ -2,7 +2,7 @@
 
 module Main where
 
-import Data.Internal.Pokemon
+--import Data.Internal.Pokemon
 import qualified Data.ByteString.Lazy as B
 
 main :: IO ()

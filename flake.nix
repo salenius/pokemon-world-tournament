@@ -29,6 +29,9 @@
               haskellPackages.scientific
               haskellPackages.hoogle
               haskellPackages.random
+              # For documentation
+              texliveTeTeX
+              texlivePackages.lastpage
 
               # Try out different CSV tools and which one is the best
               pkgs-new.xan # CSV parser
